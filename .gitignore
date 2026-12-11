@@ -16,3 +16,15 @@ node_modules/
 # Real secret files (use templates only)
 **/secret-values.yaml
 **/secrets-real.yaml
+
+# Terraform local files and state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+*.tfplan
+*.swo
+*.swp
