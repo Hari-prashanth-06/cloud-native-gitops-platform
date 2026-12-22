@@ -83,6 +83,7 @@ jobs:
           context: .
           file: docker/Dockerfile
           platforms: ${{ matrix.platform }}
+          no-cache: true
           load: true
           tags: cloud-native-gitops-platform:scan-${{ matrix.arch }}
 
