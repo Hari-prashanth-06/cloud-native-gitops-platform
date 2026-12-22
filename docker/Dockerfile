@@ -23,6 +23,7 @@ RUN rm -rf \
 
 # Stage 2: Runtime image
 FROM python:3.13-alpine
+RUN apk upgrade --no-cache
 
 WORKDIR /app
 
